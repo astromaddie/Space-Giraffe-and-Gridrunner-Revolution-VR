@@ -1,0 +1,4 @@
+flavour = acid
+borderless = 0
+max_fps = 60
+vsync = 0
