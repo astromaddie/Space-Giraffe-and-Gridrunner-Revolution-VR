@@ -2,6 +2,9 @@
 
 I run the original Windows Steam games on Steam Frame through Proton Experimental ARM64. Each mod uses a Direct3D 9 wrapper to draw the stereo views and pass your controller input to the game. They share the OpenXR and DXVK code.
 
+- **Motion-tracked steering:** Sweep the right controller along the rim to move the claw in Space Giraffe, or point across the playfield to move the ship in Gridrunner Revolution.
+- **Volumetric 3D effects:** Both mods reconstruct particle depth and render the effects separately for each eye. Space Giraffe’s ribbons and light trails extend into the space around the web; Gridrunner’s sparks and explosions spread in front of and behind the playfield.
+
 ## What you'll need
 
 Use a Steam account that owns the game you're setting up. I built against these Windows versions. The hashes are SHA-256 of the executables.
